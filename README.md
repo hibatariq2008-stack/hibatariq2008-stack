@@ -14,7 +14,7 @@ Right now, I am diving deep into **JavaScript** via YouTube after successfully m
 
 ### 🎈 Fun Facts About Me
 - 📚 I am a big bookworm and absolutely love reading novels in my free time!
-- 🌍 Learning never stops! I am currently learning **Arabic** on Duolingo.
+- 🌍 Learning never stops! I am currently learning **Arabic** on youtube.
 - 🗣️ Improving day by day — I use YouTube to enhance my **English** communication skills.
 
 ---
@@ -25,7 +25,7 @@ I started my coding journey in 2026. My dream is to build websites that can help
 ---
 
 ### 💡 My Golden Rule
-> "Never give up, always try again and again!" 🧗‍♂️✨
+> "Never give up, try again and again!" 🧗‍♂️✨
 
 ---
 
